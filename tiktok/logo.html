@@ -1,0 +1,26 @@
+<!DOCTYPE html><html><head><style>
+html,body{margin:0;width:1080px;height:1080px;background:#0b0a1a;overflow:hidden}
+.wrap{position:relative;width:1080px;height:1080px;display:flex;align-items:center;justify-content:center;
+ background:radial-gradient(circle at 50% 50%,#1b1640 0%,#0b0a1a 70%)}
+.ring{width:1000px;height:1000px;border-radius:50%;padding:34px;box-sizing:border-box;
+ background:linear-gradient(135deg,#ff5fb5 0%,#c66bd6 35%,#8f74e8 65%,#5d6fe0 100%);
+ box-shadow:0 0 60px rgba(200,100,220,.45)}
+.gap{width:100%;height:100%;border-radius:50%;padding:14px;box-sizing:border-box;background:#1a1236}
+.inner{position:relative;width:100%;height:100%;border-radius:50%;overflow:hidden;
+ background:linear-gradient(160deg,#7a2a78 0%,#4a1f63 35%,#2a1f5a 65%,#1c2560 100%);
+ box-shadow:inset 0 0 80px rgba(0,0,0,.55)}
+.inner::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 30% 15%,rgba(255,120,200,.25),transparent 55%)}
+.vice{position:absolute;left:0;right:0;top:215px;text-align:center;z-index:2;
+ font-family:'Inter';font-weight:900;font-size:300px;letter-spacing:-6px;color:#fff;line-height:1;
+ transform:skewX(-12deg);
+ -webkit-text-stroke:16px #0a0a0a;paint-order:stroke fill;
+ text-shadow:10px 14px 0 rgba(0,0,0,.55),0 0 40px rgba(0,0,0,.35)}
+.band{position:absolute;left:105px;right:105px;top:555px;height:128px;z-index:2;
+ transform:skewX(-10deg);
+ background:linear-gradient(90deg,#f0508f 0%,#c56ad0 50%,#5b8af0 100%);
+ box-shadow:0 10px 25px rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center}
+.band span{font-family:'Inter';font-weight:900;font-size:78px;letter-spacing:18px;color:#fff;
+ margin-right:-18px;transform:skewX(-4deg);text-shadow:3px 4px 0 rgba(0,0,0,.25)}
+</style></head><body><div class="wrap"><div class="ring"><div class="gap"><div class="inner">
+<div class="vice">VICE</div><div class="band"><span>CLASIFICADO</span></div>
+</div></div></div></div></body></html>
